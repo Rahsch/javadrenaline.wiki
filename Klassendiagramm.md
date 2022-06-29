@@ -1,4 +1,1 @@
-![Klassendiagramm_Javadrenaline](https://user-images.githubusercontent.com/88612168/171509507-7bfba971-3b45-48ca-805c-95905d57c330.png)
-
-Oder als Draw.io Datei: [Klassendiagramm_Javadrenaline2.0.zip](https://github.com/Rahsch/javadrenaline/files/8819050/Klassendiagramm_Javadrenaline2.0.zip)
- 
+![Aktuelles UML](https://user-images.githubusercontent.com/104505844/176500706-ea9ee3e0-fcff-41a0-a096-0bceb8c5bb45.png)
