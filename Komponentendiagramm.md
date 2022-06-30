@@ -1,1 +1,1 @@
-![Komponentendiagramm](https://user-images.githubusercontent.com/104505844/171515874-dbe9966b-e5ab-400c-9fc9-2f73cf5f0c4c.png)
+![Komponenten Diagramm](https://user-images.githubusercontent.com/104505844/176742633-428b5494-3890-48b4-abd4-11a278927743.png)
