@@ -1,1 +1,1 @@
-![Aktuelles UML](https://user-images.githubusercontent.com/104505844/176500706-ea9ee3e0-fcff-41a0-a096-0bceb8c5bb45.png)
+![grafik](https://user-images.githubusercontent.com/104505844/181916266-0e86444f-4ecb-40db-b8a3-a5e1942c3dcb.png)
