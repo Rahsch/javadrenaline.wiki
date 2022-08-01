@@ -1,2 +1,1 @@
-![Klassendiagramm](https://user-images.githubusercontent.com/88612168/182190548-3c88b1cd-f7a3-4170-961b-03b02896ce5b.png)
-
+![Neues UML](https://user-images.githubusercontent.com/104505844/182201646-a2e8623d-bf46-4f1c-ba3c-f552ab2d6897.png)
